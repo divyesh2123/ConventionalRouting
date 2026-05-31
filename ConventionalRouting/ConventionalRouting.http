@@ -1,0 +1,6 @@
+@ConventionalRouting_HostAddress = http://localhost:5106
+
+GET {{ConventionalRouting_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
